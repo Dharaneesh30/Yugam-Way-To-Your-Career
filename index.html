@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Yugam Way To Your Carrer</title>
+    <link rel="icon" type="image/x-icon" href="icon.jpg">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <img src="logo.png" height="100" width="100">
+    <p>A.M.I.G.O</p>
+    <p>Welcome to our YUGAM Way To Your Career</p>
+    <p>where your journey to a successful and fulfilling career begins! </p>
+    <br>
+    <br>
+    <div class="login-container">
+        <h2>SIGN IN YOUR ACCOUNT</h2>
+    <form action="10th and 12th home page.html" method="get">
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="login-button">Login</button></div>
+        </form>
+        <a href="New user.html" >Sign up?</a>
+        <div id="datetime"></div>
+        <script src="clock.js"></script>
+        <div class="container">
+        <h4>||support email:yugamcareer@gmail.com||</h4>
+        <h4>© yugamwaytoyourcareer@2024||</h4><br>
+        <br>
+        <a href="terms&conditions.html" class="terms-link">Terms and Conditions</a>
+        </div>
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const form = document.querySelector('form');
+                const passwordInput = document.querySelector('input[name="password"]');
+    
+                form.addEventListener('submit', (event) => {
+                    const password = passwordInput.value;
+                    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,16}$/;
+    
+                    if (!passwordRegex.test(password)) {
+                        event.preventDefault();
+                        alert('Password should have one uppercase, one lowercase, one special character, one number.It should have 8-16 characters');
+                    }
+                });
+            });
+        </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign up your new account</title>
+    <link rel="stylesheet" href="stylesheet1.css">
+    <link rel="icon" type="image/x-icon" href="icon.jpg">
+</head>
+
+<body>
+<div class="container">
+    <h2>Sign up</h2>
+    <form action="10th and 12th home page.html" method="get">
+        <label name="name">Username</label>
+        <input type="text" name="username" placeholder="Username" required><br>
+        <label name="password">Password</label>
+        <input type="password" name="password" placeholder="Password" value="" required><br>
+        <label name="DOB">DOB</label>
+        <input type="date" name="DOB" required>
+        <label name="email">Email ID:</label>
+        <input type="email" name="email" placeholder="abc@gmail.com" required><br>
+        <input type="submit" value="Login">
+    </form>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const form = document.querySelector('form');
+        const passwordInput = document.querySelector('input[name="password"]');
+
+        form.addEventListener('submit', (event) => {
+            const password = passwordInput.value;
+            const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,16}$/;
+
+            if (!passwordRegex.test(password)) {
+                event.preventDefault();
+                alert('Password should have one uppercase, one lowercase, one special character, one number.It should have 8-16 characters');
+            }
+        });
+    });
+</script>
+</body>
+</html>
